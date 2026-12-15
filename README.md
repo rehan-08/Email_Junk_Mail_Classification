@@ -26,6 +26,9 @@ Both public datasets are synthetic. The written newsletters use made-up firms an
 | calendar_message | 1 |
 | **Total** | **574** (109 with an unsure note) |
 
+## How the emails were labelled
+I labelled 33 emails myself first. Claude (claude-opus-5-5, in Claude Code) then suggested a label for every email. I checked its suggestions against the ones I had labelled: 14 of my 33 differed from Claude's suggestion, and I kept my own label for all of them. I then went through the rest of Claude's suggestions in the labelling sheet below. The 90 written newsletters were also written with Claude. Full details and the exact prompts are in `DATASHEET.md`.
+
 ## Files
 | File | What it is |
 |---|---|
@@ -36,7 +39,7 @@ Both public datasets are synthetic. The written newsletters use made-up firms an
 
 ## Links
 - Kaggle notebook (pull, clean, sample): https://www.kaggle.com/code/rehanmhate/email-dataset
-- Labelling sheet (Google Sheets, see File → Version history): https://docs.google.com/spreadsheets/d/1n7Ie9rNDQekeMpfuwwGKWtKCgUQ2_czygrlM7SR0Zdc
+- Labelling sheet (Google Sheets, see File → Version history): https://docs.google.com/spreadsheets/d/1n7Ie9rNDQekeMpfuwwGKWtKCgUQ2_czygrlM7SR0Zdc/edit?gid=534170847#gid=534170847
 
 ## Author
 Rehan Mhate · Kaggle: rehanmhate
