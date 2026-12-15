@@ -24,7 +24,7 @@ Intern: Rehan Mhate · Dates: 2026-12-06 to 2026-12-13 · Guide version: 2026-11
 - Licence: Apache-2.0 (gated on Hugging Face; access granted to my account, downloaded with a read token)
 - Downloaded on: 2026-12-08 (notebook re-run 2026-12-12) · Version or file name: full_dataset.csv (main branch)
 - Rows available: 13,477 · Rows taken: 270
-- How rows were picked: in the Kaggle notebook (<notebook link>), after cleaning, a random sample with seed 42. Up to 20 survey-keyword rows were taken first (non-spam before spam), then quotas per source category: promotions 140, updates 35, social_media 45, forum 20, spam 20, verify_code 10, with finance-keyword rows first within each category and the rest at random. Key = the dataset's own `id`.
+- How rows were picked: in the Kaggle notebook (https://www.kaggle.com/code/rehanmhate/email-dataset), after cleaning, a random sample with seed 42. Up to 20 survey-keyword rows were taken first (non-spam before spam), then quotas per source category: promotions 140, updates 35, social_media 45, forum 20, spam 20, verify_code 10, with finance-keyword rows first within each category and the rest at random. Key = the dataset's own `id`.
 
 ### 2. imnim/multiclass-email-classification
 - Name and link: imnim/multiclass-email-classification, https://huggingface.co/datasets/imnim/multiclass-email-classification
@@ -49,7 +49,7 @@ Intern: Rehan Mhate · Dates: 2026-12-06 to 2026-12-13 · Guide version: 2026-11
 - Anything else left out, and why: nothing was dropped after sampling. All 484 sampled emails were labelled.
 
 ## Labelling
-- Who labelled, and roughly how many hours: Rehan Mhate, about <n> hours (labelling and review)
+- Who labelled, and roughly how many hours: Rehan Mhate, about <n> hours (labelling and review). Labelling was done in a Google Sheet; its version history shows when labels were edited: https://docs.google.com/spreadsheets/d/1n7Ie9rNDQekeMpfuwwGKWtKCgUQ2_czygrlM7SR0Zdc
 - Was a tool or LLM used to suggest labels? Yes. Claude (claude-opus-5-5) in Claude Code read every sampled email and suggested a category and, where unsure, a note. Prompts, word for word: "give me a list of whats what and I will take a look over what you labelled", then "or can you just label and i will crosscheck". Before that I had labelled 33 emails myself; 14 of those differed from Claude's suggestion, and I kept my own label. I then checked every suggested label. Labels I changed after review: <n>. Written newsletters were labelled `newsletter` when written.
 - Most common reasons for "unsure":
   - Company product or service announcements: newsletter or promotion?

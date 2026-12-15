@@ -34,7 +34,9 @@ Both public datasets are synthetic. The written newsletters use made-up firms an
 | `written_newsletters.py` | Script that produces the 90 written newsletters |
 | `check_emails.py` | Checks `emails.csv` and that the datasheet counts match: `python check_emails.py emails.csv DATASHEET.md` |
 
-The Kaggle notebook that pulls, cleans and samples the public datasets is linked in `DATASHEET.md`.
+## Links
+- Kaggle notebook (pull, clean, sample): https://www.kaggle.com/code/rehanmhate/email-dataset
+- Labelling sheet (Google Sheets, see File → Version history): https://docs.google.com/spreadsheets/d/1n7Ie9rNDQekeMpfuwwGKWtKCgUQ2_czygrlM7SR0Zdc
 
 ## Author
 Rehan Mhate · Kaggle: rehanmhate
