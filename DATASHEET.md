@@ -34,13 +34,13 @@ Intern: Rehan Mhate · Dates: 2026-12-06 to 2026-12-15 · Guide version: 2026-11
 - How rows were picked: added to cover newsletters. Took every row with the source label "Newsletters" (199) plus every other row mentioning newsletter/edition/issue/digest/roundup/weekly update/monthly update (15). Key = `email_dataset.json:<row>`, row counted from 0 in the original file.
 
 ### 3. Written emails
-- See "Written emails" below. Key = `written:<number>`, source = `written`.
+- See "Written emails" below. Key = `written-rm-<number>` (written-rm-001 to written-rm-090), source = `written`.
 
 ## Written emails (if you wrote any)
 - Written by hand or with a tool: with a tool: Claude (claude-opus-5-5) in Claude Code. The emails and the script that produces them are in `written_newsletters.py`.
 - Prompts used, word for word: "finalize everything and give it to me i need to update the github repo". Claude chose to write the missing newsletters, following the task rules: finance-focused newsletters from outside organisations, made-up firms and people, all addresses on example.com.
-- How many written, how many kept, and why the others were rejected: 90 written, 90 kept, 0 rejected.
-- What was edited by hand: <nothing / describe your edits>
+- How many written, how many kept, and why the others were rejected: 90 written, 90 kept, 0 rejected. Writing them was approved by my mentor, who asked for finance newsletters, made-up people, example.com addresses and keys like written-rm-001.
+- What was edited by hand: nothing; the emails are used as Claude wrote them.
 - Why: the two datasets together had only 64 real newsletters against a target of 150.
 
 ## Cleaning

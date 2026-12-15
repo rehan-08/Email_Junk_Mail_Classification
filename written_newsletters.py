@@ -276,7 +276,7 @@ def rows():
         for subject, body in issues:
             n += 1
             yield {
-                "key": f"written:{n:03d}",
+                "key": f"written-rm-{n:03d}",
                 "source": "written",
                 "subject": subject,
                 "body": body + "\n\n" + footer,

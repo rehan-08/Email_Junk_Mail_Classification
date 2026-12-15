@@ -488,7 +488,7 @@ verify_code_17,jason23322/high-accuracy-email-classifier,Coinbase withdrawal aut
 verify_code_245,jason23322/high-accuracy-email-classifier,High-Risk Transaction Authorization: 556677,"A $2,850 wire transfer to Bank of Cyprus requires secondary approval. Enter authorization code 556677 on the transaction confirmation screen within 5 minutes. This additional security layer activates for international transfers exceeding $1,000. Transaction details available in your secure message center. Failure to authorize within time window will automatically cancel transfer with 3-business day hold on funds. If fraudulent, report immediately to our 24/7 fraud hotline: 1-800-555-0199 reference TXN-4479.",,,phishing_scam,
 verify_code_180,jason23322/high-accuracy-email-classifier,Beneficiary Designation PIN: 655019,Life insurance policy update requires verification. Enter 655019 at beneficiaryupdate.com/policy-POL-5566. Legal witness requirements waived through this secure portal.,,,phishing_scam,pushes code into third-party site
 verify_code_25,jason23322/high-accuracy-email-classifier,Wire Transfer Code: 6493,"Initiated $1,200 transfer to Bank of America. Verification code: 6493 (valid 3 min)",,,phishing_scam,
-written:001,written,Harborview Weekly Brief: Rate jitters return,"Good morning,
+written-rm-001,written,Harborview Weekly Brief: Rate jitters return,"Good morning,
 
 Equities gave back part of last month's rally this week as Treasury yields climbed on firmer wage data. Defensive sectors held up best, while small caps lagged. In our view the move is a reset of rate expectations rather than a change in the earnings outlook.
 
@@ -499,7 +499,7 @@ Positioning: we remain neutral on equities and keep a modest overweight to short
 The Harborview Research team
 
 You're receiving the Harborview Weekly Brief because you subscribed at example.com/harborview. Unsubscribe: example.com/unsubscribe",Harborview Research <weekly.brief@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:002,written,Harborview Weekly Brief: Breadth finally improves,"Good morning,
+written-rm-002,written,Harborview Weekly Brief: Breadth finally improves,"Good morning,
 
 For the first time in several months, more than half of large-cap stocks finished the week above their 50-day averages. Leadership broadened beyond mega-cap technology into industrials and financials.
 
@@ -510,7 +510,7 @@ Chart of the week: equal-weight versus cap-weight performance, year to date.
 The Harborview Research team
 
 You're receiving the Harborview Weekly Brief because you subscribed at example.com/harborview. Unsubscribe: example.com/unsubscribe",Harborview Research <weekly.brief@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:003,written,Harborview Weekly Brief: Quarter-end rebalancing,"Good morning,
+written-rm-003,written,Harborview Weekly Brief: Quarter-end rebalancing,"Good morning,
 
 Quarter-end flows dominated trading this week as pension funds rebalanced after strong equity gains. Expect some of that pressure to fade in the first days of the new quarter.
 
@@ -521,7 +521,7 @@ Inside this issue: a rebalancing checklist, our updated sector scorecard and a n
 The Harborview Research team
 
 You're receiving the Harborview Weekly Brief because you subscribed at example.com/harborview. Unsubscribe: example.com/unsubscribe",Harborview Research <weekly.brief@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:004,written,Harborview Weekly Brief: Volatility is back on the menu,"Good morning,
+written-rm-004,written,Harborview Weekly Brief: Volatility is back on the menu,"Good morning,
 
 The volatility index jumped to its highest level in three months after weaker-than-expected manufacturing surveys in Europe and Asia. US markets ended the week lower but well off their lows.
 
@@ -532,7 +532,7 @@ Client conversation starter: remind clients that a 5-10% dip happens in most yea
 The Harborview Research team
 
 You're receiving the Harborview Weekly Brief because you subscribed at example.com/harborview. Unsubscribe: example.com/unsubscribe",Harborview Research <weekly.brief@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:005,written,Harborview Weekly Brief: Year-end outlook preview,"Good morning,
+written-rm-005,written,Harborview Weekly Brief: Year-end outlook preview,"Good morning,
 
 Our full 2027 outlook arrives next week. A preview of the main themes:
 
@@ -546,7 +546,7 @@ We'll host a short Q&A for subscribers after publication.
 The Harborview Research team
 
 You're receiving the Harborview Weekly Brief because you subscribed at example.com/harborview. Unsubscribe: example.com/unsubscribe",Harborview Research <weekly.brief@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:006,written,Fixed Income Monthly: The case for intermediate duration,"Dear subscriber,
+written-rm-006,written,Fixed Income Monthly: The case for intermediate duration,"Dear subscriber,
 
 With the yield curve slowly un-inverting, we believe intermediate maturities (3-7 years) offer the best balance of income and protection if growth slows. Cash yields remain attractive but will fall quickly once policy rates come down.
 
@@ -558,7 +558,7 @@ In this issue:
 Northgate Fixed Income Team
 
 Northgate Fixed Income Monthly is sent to registered subscribers. Manage preferences: example.com/northgate/preferences",Northgate Asset Management <fixed.income@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:007,written,Fixed Income Monthly: Credit spreads and what could widen them,"Dear subscriber,
+written-rm-007,written,Fixed Income Monthly: Credit spreads and what could widen them,"Dear subscriber,
 
 Investment-grade spreads sit near the tight end of their 10-year range. That reflects healthy balance sheets, but leaves little room for error.
 
@@ -569,7 +569,7 @@ Our stance: favour higher-quality issuers and keep high-yield exposure below ben
 Northgate Fixed Income Team
 
 Northgate Fixed Income Monthly is sent to registered subscribers. Manage preferences: example.com/northgate/preferences",Northgate Asset Management <fixed.income@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:008,written,Fixed Income Monthly: TIPS after the inflation scare,"Dear subscriber,
+written-rm-008,written,Fixed Income Monthly: TIPS after the inflation scare,"Dear subscriber,
 
 Treasury Inflation-Protected Securities have lagged nominal Treasuries this year as inflation expectations eased. Break-even rates now sit close to the long-run average.
 
@@ -580,7 +580,7 @@ Also inside: a primer on laddering TIPS for retirement income and our quarterly 
 Northgate Fixed Income Team
 
 Northgate Fixed Income Monthly is sent to registered subscribers. Manage preferences: example.com/northgate/preferences",Northgate Asset Management <fixed.income@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:009,written,Fixed Income Monthly: Municipal versus taxable yields,"Dear subscriber,
+written-rm-009,written,Fixed Income Monthly: Municipal versus taxable yields,"Dear subscriber,
 
 For clients in the top brackets, tax-equivalent yields on high-grade municipal bonds remain compelling compared with corporates of similar quality.
 
@@ -591,7 +591,7 @@ Reminder: our muni specialists publish a separate weekly note. Reply to this ema
 Northgate Fixed Income Team
 
 Northgate Fixed Income Monthly is sent to registered subscribers. Manage preferences: example.com/northgate/preferences",Northgate Asset Management <fixed.income@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:010,written,Fixed Income Monthly: 2027 bond market outlook,"Dear subscriber,
+written-rm-010,written,Fixed Income Monthly: 2027 bond market outlook,"Dear subscriber,
 
 Our 2027 outlook for fixed income in brief:
 
@@ -605,7 +605,7 @@ The full report is available to subscribers on our research portal.
 Northgate Fixed Income Team
 
 Northgate Fixed Income Monthly is sent to registered subscribers. Manage preferences: example.com/northgate/preferences",Northgate Asset Management <fixed.income@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:011,written,Fed Watch: What to expect from this month's meeting,"Hello readers,
+written-rm-011,written,Fed Watch: What to expect from this month's meeting,"Hello readers,
 
 Markets have fully priced a pause at next week's FOMC meeting. The real news will be in the statement and the updated projections.
 
@@ -619,7 +619,7 @@ We will send a same-day recap after the press conference.
 The Fed Watch Letter
 
 The Fed Watch Letter is an independent publication. Not investment advice. Unsubscribe at example.com/fedwatch/unsubscribe",The Fed Watch Letter <fedwatch@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:012,written,Fed Watch: Meeting recap - a patient Fed,"Hello readers,
+written-rm-012,written,Fed Watch: Meeting recap - a patient Fed,"Hello readers,
 
 As expected, rates were left unchanged. The chair stressed patience and said the committee needs 'more good inflation readings' before cutting.
 
@@ -630,7 +630,7 @@ Our read: the first cut is more likely in the second quarter than the first.
 The Fed Watch Letter
 
 The Fed Watch Letter is an independent publication. Not investment advice. Unsubscribe at example.com/fedwatch/unsubscribe",The Fed Watch Letter <fedwatch@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:013,written,Fed Watch: Reading the minutes,"Hello readers,
+written-rm-013,written,Fed Watch: Reading the minutes,"Hello readers,
 
 The minutes from last month's meeting showed a committee more divided than the statement suggested. Several participants worried that cutting too early could re-ignite inflation, while others pointed to cooling job openings.
 
@@ -641,7 +641,7 @@ Next data to watch: core PCE and the employment report.
 The Fed Watch Letter
 
 The Fed Watch Letter is an independent publication. Not investment advice. Unsubscribe at example.com/fedwatch/unsubscribe",The Fed Watch Letter <fedwatch@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:014,written,Fed Watch: The labour market is the swing factor,"Hello readers,
+written-rm-014,written,Fed Watch: The labour market is the swing factor,"Hello readers,
 
 Payroll growth slowed for a third straight month and the unemployment rate ticked up. Wage growth is easing but remains above the level the Fed considers consistent with 2% inflation.
 
@@ -650,7 +650,7 @@ Why this matters for portfolios: a softer labour market makes earlier cuts more 
 The Fed Watch Letter
 
 The Fed Watch Letter is an independent publication. Not investment advice. Unsubscribe at example.com/fedwatch/unsubscribe",The Fed Watch Letter <fedwatch@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:015,written,Fed Watch: Global central banks diverge,"Hello readers,
+written-rm-015,written,Fed Watch: Global central banks diverge,"Hello readers,
 
 This week the European Central Bank cut rates for the second time while the Bank of Japan signalled further normalisation. The Fed sits in between.
 
@@ -659,7 +659,7 @@ Diverging policy is starting to move currencies: the dollar has softened against
 The Fed Watch Letter
 
 The Fed Watch Letter is an independent publication. Not investment advice. Unsubscribe at example.com/fedwatch/unsubscribe",The Fed Watch Letter <fedwatch@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:016,written,ETF Flows Digest: Bond ETFs lead weekly inflows,"This week in ETF flows:
+written-rm-016,written,ETF Flows Digest: Bond ETFs lead weekly inflows,"This week in ETF flows:
 
 - Fixed income ETFs took in the most new money, led by short-term Treasury funds.
 - US large-cap equity funds saw modest outflows after a strong month.
@@ -671,7 +671,7 @@ Takeaway: investors are locking in yields and leaning defensive heading into ear
 ETF Flows Digest
 
 ETF Flows Digest - weekly data for financial professionals. Unsubscribe: example.com/etfdigest/unsubscribe",ETF Flows Digest <etf.digest@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:017,written,ETF Flows Digest: International funds see a turnaround,"This week in ETF flows:
+written-rm-017,written,ETF Flows Digest: International funds see a turnaround,"This week in ETF flows:
 
 - Developed international equity ETFs had their best week of inflows this year.
 - Emerging market funds were mixed: inflows to broad funds, outflows from single-country China funds.
@@ -682,7 +682,7 @@ We also look at the fee war in core equity funds, where several issuers cut expe
 ETF Flows Digest
 
 ETF Flows Digest - weekly data for financial professionals. Unsubscribe: example.com/etfdigest/unsubscribe",ETF Flows Digest <etf.digest@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:018,written,ETF Flows Digest: Active ETFs pass a milestone,"This week in ETF flows:
+written-rm-018,written,ETF Flows Digest: Active ETFs pass a milestone,"This week in ETF flows:
 
 Actively managed ETFs now account for a record share of new fund launches and roughly a third of year-to-date inflows. Active fixed income has been the biggest winner.
 
@@ -691,7 +691,7 @@ Also this week: covered-call income ETFs keep attracting retirees, and leveraged
 ETF Flows Digest
 
 ETF Flows Digest - weekly data for financial professionals. Unsubscribe: example.com/etfdigest/unsubscribe",ETF Flows Digest <etf.digest@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:019,written,ETF Flows Digest: Tax-loss harvesting season,"This week in ETF flows:
+written-rm-019,written,ETF Flows Digest: Tax-loss harvesting season,"This week in ETF flows:
 
 Year-end tax-loss harvesting is under way. We see the usual pattern of swaps between similar index funds, especially in small-cap and emerging market ETFs.
 
@@ -702,7 +702,7 @@ Also inside: our list of funds expected to pay capital gains distributions this 
 ETF Flows Digest
 
 ETF Flows Digest - weekly data for financial professionals. Unsubscribe: example.com/etfdigest/unsubscribe",ETF Flows Digest <etf.digest@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:020,written,ETF Flows Digest: The year in flows,"Our annual review:
+written-rm-020,written,ETF Flows Digest: The year in flows,"Our annual review:
 
 - Total ETF inflows set a new record for the year.
 - Fixed income took a larger share than in any year since 2020.
@@ -714,7 +714,7 @@ The full review, with charts by asset class and issuer, is on our website for su
 ETF Flows Digest
 
 ETF Flows Digest - weekly data for financial professionals. Unsubscribe: example.com/etfdigest/unsubscribe",ETF Flows Digest <etf.digest@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:021,written,Compliance Corner: Marketing rule reminders,"Hello,
+written-rm-021,written,Compliance Corner: Marketing rule reminders,"Hello,
 
 This month we revisit the SEC marketing rule. Common issues found in recent exams include testimonials without the required disclosures, hypothetical performance shown to the general public, and missing records of social media posts.
 
@@ -726,7 +726,7 @@ Practical steps:
 Compliance Corner
 
 Compliance Corner is a newsletter for advisory firms. It is general information, not legal advice. Unsubscribe: example.com/cc/unsubscribe",Compliance Corner <compliance.corner@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:022,written,Compliance Corner: Cybersecurity and Reg S-P updates,"Hello,
+written-rm-022,written,Compliance Corner: Cybersecurity and Reg S-P updates,"Hello,
 
 Amendments to Regulation S-P require written incident response programmes and customer notification after certain data breaches. Smaller firms have additional time to comply, but the work takes longer than most expect.
 
@@ -735,7 +735,7 @@ In this issue: a checklist for vendor due diligence, sample notification languag
 Compliance Corner
 
 Compliance Corner is a newsletter for advisory firms. It is general information, not legal advice. Unsubscribe: example.com/cc/unsubscribe",Compliance Corner <compliance.corner@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:023,written,Compliance Corner: Annual review season,"Hello,
+written-rm-023,written,Compliance Corner: Annual review season,"Hello,
 
 It's time for the annual compliance review. We suggest focusing on three areas regulators continue to flag: fee billing accuracy, conflicts disclosure in Form ADV and best-execution reviews.
 
@@ -744,7 +744,7 @@ Also this month: what to include in your written review, how to document testing
 Compliance Corner
 
 Compliance Corner is a newsletter for advisory firms. It is general information, not legal advice. Unsubscribe: example.com/cc/unsubscribe",Compliance Corner <compliance.corner@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:024,written,Compliance Corner: Off-channel communications,"Hello,
+written-rm-024,written,Compliance Corner: Off-channel communications,"Hello,
 
 Enforcement actions over text messages and messaging apps continue. Firms of all sizes are expected to capture and retain business communications, whichever device is used.
 
@@ -753,7 +753,7 @@ We outline policy language, archiving options and how to handle a client who ins
 Compliance Corner
 
 Compliance Corner is a newsletter for advisory firms. It is general information, not legal advice. Unsubscribe: example.com/cc/unsubscribe",Compliance Corner <compliance.corner@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:025,written,Compliance Corner: Regulatory calendar for 2027,"Hello,
+written-rm-025,written,Compliance Corner: Regulatory calendar for 2027,"Hello,
 
 Our regulatory calendar for next year is ready. Key dates include the Form ADV annual amendment deadline, Form PF updates for private fund advisers, and the phased compliance dates for Reg S-P.
 
@@ -762,7 +762,7 @@ Download the calendar from our resource page and add it to your firm's complianc
 Compliance Corner
 
 Compliance Corner is a newsletter for advisory firms. It is general information, not legal advice. Unsubscribe: example.com/cc/unsubscribe",Compliance Corner <compliance.corner@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:026,written,Retirement Income Report: Rethinking the 4% rule,"Dear reader,
+written-rm-026,written,Retirement Income Report: Rethinking the 4% rule,"Dear reader,
 
 With bond yields higher than a few years ago, safe withdrawal rates look healthier. Our updated research suggests a starting rate of 4.0-4.5% for a balanced portfolio over 30 years, with flexible spending rules adding further room.
 
@@ -771,7 +771,7 @@ Also in this issue: guardrail strategies, the sequence-of-returns risk in early 
 Lakeside Planning Institute
 
 The Retirement Income Report is published monthly by Lakeside Planning Institute. Unsubscribe: example.com/rir/unsubscribe",Retirement Income Report <retirement.report@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:027,written,Retirement Income Report: Social Security claiming strategies,"Dear reader,
+written-rm-027,written,Retirement Income Report: Social Security claiming strategies,"Dear reader,
 
 This month we look at claiming decisions for married couples. Delaying the higher earner's benefit to age 70 often provides the best survivor protection, even if the lower earner claims earlier.
 
@@ -780,7 +780,7 @@ We include three case studies and a one-page client handout you can share.
 Lakeside Planning Institute
 
 The Retirement Income Report is published monthly by Lakeside Planning Institute. Unsubscribe: example.com/rir/unsubscribe",Retirement Income Report <retirement.report@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:028,written,Retirement Income Report: Required minimum distributions,"Dear reader,
+written-rm-028,written,Retirement Income Report: Required minimum distributions,"Dear reader,
 
 A refresher on RMD rules: the starting age, the treatment of inherited IRAs under the 10-year rule, and how qualified charitable distributions can reduce taxable income.
 
@@ -789,7 +789,7 @@ We also cover common mistakes, such as missing the first RMD deadline or miscalc
 Lakeside Planning Institute
 
 The Retirement Income Report is published monthly by Lakeside Planning Institute. Unsubscribe: example.com/rir/unsubscribe",Retirement Income Report <retirement.report@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:029,written,Retirement Income Report: Healthcare costs before Medicare,"Dear reader,
+written-rm-029,written,Retirement Income Report: Healthcare costs before Medicare,"Dear reader,
 
 For clients retiring before 65, health insurance is often the largest new expense. We compare marketplace plans, COBRA and retiree coverage, and show how managing taxable income can lower premiums.
 
@@ -798,7 +798,7 @@ Also: a checklist for the Medicare enrollment window.
 Lakeside Planning Institute
 
 The Retirement Income Report is published monthly by Lakeside Planning Institute. Unsubscribe: example.com/rir/unsubscribe",Retirement Income Report <retirement.report@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:030,written,Retirement Income Report: Annual survey results,"Dear reader,
+written-rm-030,written,Retirement Income Report: Annual survey results,"Dear reader,
 
 Our annual survey of 1,200 pre-retirees found that running out of money remains the top worry, ahead of healthcare costs and market falls. Fewer than half had a written income plan.
 
@@ -807,7 +807,7 @@ We summarise the findings and what they mean for how advisors frame retirement c
 Lakeside Planning Institute
 
 The Retirement Income Report is published monthly by Lakeside Planning Institute. Unsubscribe: example.com/rir/unsubscribe",Retirement Income Report <retirement.report@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:031,written,Tax Insights: Year-end planning checklist,"Hello,
+written-rm-031,written,Tax Insights: Year-end planning checklist,"Hello,
 
 Our year-end checklist for clients:
 
@@ -822,7 +822,7 @@ The full checklist, with deadlines, is on our website.
 Pinecrest Tax Insights
 
 Pinecrest Tax Insights is for informational purposes only. Unsubscribe: example.com/pinecrest/unsubscribe",Pinecrest Tax Insights <tax.insights@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:032,written,Tax Insights: Roth conversions explained,"Hello,
+written-rm-032,written,Tax Insights: Roth conversions explained,"Hello,
 
 Roth conversions can make sense when a client's current tax rate is lower than the rate they expect in retirement. Early retirement, a sabbatical or a business loss year can open a window.
 
@@ -831,7 +831,7 @@ This issue covers how to size a conversion, paying the tax from outside the IRA 
 Pinecrest Tax Insights
 
 Pinecrest Tax Insights is for informational purposes only. Unsubscribe: example.com/pinecrest/unsubscribe",Pinecrest Tax Insights <tax.insights@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:033,written,Tax Insights: Estimated taxes for retirees,"Hello,
+written-rm-033,written,Tax Insights: Estimated taxes for retirees,"Hello,
 
 Retirees with investment income often underpay estimated taxes. We explain the safe-harbour rules, how withholding from IRA distributions can cover the gap, and what penalties to expect if payments are missed.
 
@@ -840,14 +840,14 @@ Also: a short guide to the new tax tables for next year.
 Pinecrest Tax Insights
 
 Pinecrest Tax Insights is for informational purposes only. Unsubscribe: example.com/pinecrest/unsubscribe",Pinecrest Tax Insights <tax.insights@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:034,written,Tax Insights: Gifting and the annual exclusion,"Hello,
+written-rm-034,written,Tax Insights: Gifting and the annual exclusion,"Hello,
 
 The annual gift tax exclusion lets clients transfer assets to family without using their lifetime exemption. We cover gifts to minors, 529 plan front-loading and paying tuition or medical bills directly.
 
 Pinecrest Tax Insights
 
 Pinecrest Tax Insights is for informational purposes only. Unsubscribe: example.com/pinecrest/unsubscribe",Pinecrest Tax Insights <tax.insights@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:035,written,Tax Insights: Filing season preview,"Hello,
+written-rm-035,written,Tax Insights: Filing season preview,"Hello,
 
 Filing season opens in a few weeks. A preview of what's new: updated brackets and standard deductions, changes to reporting for digital assets, and new forms for certain retirement plan distributions.
 
@@ -856,7 +856,7 @@ We'll publish a detailed client guide in January.
 Pinecrest Tax Insights
 
 Pinecrest Tax Insights is for informational purposes only. Unsubscribe: example.com/pinecrest/unsubscribe",Pinecrest Tax Insights <tax.insights@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:036,written,Wealth Industry Daily: Consolidation continues,"Today's top stories:
+written-rm-036,written,Wealth Industry Daily: Consolidation continues,"Today's top stories:
 
 - Two mid-sized RIAs announce a merger, creating a firm with $9 billion in client assets.
 - Survey: advisors expect fee pressure to continue, especially on smaller accounts.
@@ -868,7 +868,7 @@ Read the full stories on our website.
 Wealth Industry Daily
 
 Wealth Industry Daily - news for wealth management professionals. Manage your subscription at example.com/wid",Wealth Industry Daily <daily@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:037,written,Wealth Industry Daily: Advisor headcount trends,"Today's top stories:
+written-rm-037,written,Wealth Industry Daily: Advisor headcount trends,"Today's top stories:
 
 - New data shows the number of advisors near retirement age keeps rising faster than new entrants.
 - Firms add paid internships and career-changer programmes to recruit talent.
@@ -879,7 +879,7 @@ Plus: our weekly roundup of moves and hires.
 Wealth Industry Daily
 
 Wealth Industry Daily - news for wealth management professionals. Manage your subscription at example.com/wid",Wealth Industry Daily <daily@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:038,written,Wealth Industry Daily: Technology spending rises,"Today's top stories:
+written-rm-038,written,Wealth Industry Daily: Technology spending rises,"Today's top stories:
 
 - Advisory firms plan to increase technology budgets next year, led by CRM and planning software.
 - AI note-taking tools spread quickly, raising new compliance questions.
@@ -888,7 +888,7 @@ written:038,written,Wealth Industry Daily: Technology spending rises,"Today's to
 Wealth Industry Daily
 
 Wealth Industry Daily - news for wealth management professionals. Manage your subscription at example.com/wid",Wealth Industry Daily <daily@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:039,written,Wealth Industry Daily: Fee trends report,"Today's top stories:
+written-rm-039,written,Wealth Industry Daily: Fee trends report,"Today's top stories:
 
 - Our annual fee study finds median AUM fees stable at the $1 million level but falling for larger accounts.
 - More firms offer flat-fee and subscription planning for younger clients.
@@ -897,7 +897,7 @@ written:039,written,Wealth Industry Daily: Fee trends report,"Today's top storie
 Wealth Industry Daily
 
 Wealth Industry Daily - news for wealth management professionals. Manage your subscription at example.com/wid",Wealth Industry Daily <daily@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:040,written,Wealth Industry Daily: The year in review,"Today's top stories:
+written-rm-040,written,Wealth Industry Daily: The year in review,"Today's top stories:
 
 Our year in review covers the biggest deals, regulatory changes and technology shifts in wealth management. Highlights include record M&A activity, the spread of model portfolios and the growth of private markets access for individual investors.
 
@@ -906,7 +906,7 @@ Thank you for reading - we'll be back after the holidays.
 Wealth Industry Daily
 
 Wealth Industry Daily - news for wealth management professionals. Manage your subscription at example.com/wid",Wealth Industry Daily <daily@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:041,written,Alternatives Quarterly: Private credit under the microscope,"Dear subscriber,
+written-rm-041,written,Alternatives Quarterly: Private credit under the microscope,"Dear subscriber,
 
 Private credit has grown rapidly as banks pulled back from middle-market lending. Returns have been strong, but rising defaults among smaller borrowers deserve attention.
 
@@ -915,7 +915,7 @@ In this issue: how to evaluate managers, liquidity terms in interval funds and w
 Alternatives Quarterly
 
 Alternatives Quarterly is for financial professionals only. Unsubscribe: example.com/altsq/unsubscribe",Alternatives Quarterly <alts.quarterly@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:042,written,Alternatives Quarterly: Real estate after the reset,"Dear subscriber,
+written-rm-042,written,Alternatives Quarterly: Real estate after the reset,"Dear subscriber,
 
 Commercial property values have fallen from their peak, with office the hardest hit. Industrial and residential rental properties have held up better.
 
@@ -924,7 +924,7 @@ We look at whether listed REITs now offer better value than private real estate 
 Alternatives Quarterly
 
 Alternatives Quarterly is for financial professionals only. Unsubscribe: example.com/altsq/unsubscribe",Alternatives Quarterly <alts.quarterly@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:043,written,Alternatives Quarterly: Hedge fund performance review,"Dear subscriber,
+written-rm-043,written,Alternatives Quarterly: Hedge fund performance review,"Dear subscriber,
 
 Multi-strategy and macro funds led hedge fund returns this quarter, while equity long/short funds roughly matched a 60/40 portfolio after fees.
 
@@ -933,7 +933,7 @@ We discuss the role of liquid alternatives in client portfolios and how to set e
 Alternatives Quarterly
 
 Alternatives Quarterly is for financial professionals only. Unsubscribe: example.com/altsq/unsubscribe",Alternatives Quarterly <alts.quarterly@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:044,written,Alternatives Quarterly: Infrastructure as an inflation hedge,"Dear subscriber,
+written-rm-044,written,Alternatives Quarterly: Infrastructure as an inflation hedge,"Dear subscriber,
 
 Infrastructure assets such as toll roads, pipelines and data centres often have revenues linked to inflation. Demand for power and digital infrastructure is a long-term tailwind.
 
@@ -942,14 +942,14 @@ This issue compares listed infrastructure funds with private vehicles now availa
 Alternatives Quarterly
 
 Alternatives Quarterly is for financial professionals only. Unsubscribe: example.com/altsq/unsubscribe",Alternatives Quarterly <alts.quarterly@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:045,written,Alternatives Quarterly: 2027 allocation views,"Dear subscriber,
+written-rm-045,written,Alternatives Quarterly: 2027 allocation views,"Dear subscriber,
 
 Our 2027 views on alternatives: favour private credit with senior security, selective real estate in residential and logistics, and infrastructure for inflation protection. We remain cautious on venture capital valuations.
 
 Alternatives Quarterly
 
 Alternatives Quarterly is for financial professionals only. Unsubscribe: example.com/altsq/unsubscribe",Alternatives Quarterly <alts.quarterly@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:046,written,Global Outlook: Emerging markets at a crossroads,"Dear reader,
+written-rm-046,written,Global Outlook: Emerging markets at a crossroads,"Dear reader,
 
 Emerging market equities trade at a steep discount to developed markets. A softer dollar and falling US rates could provide a tailwind, but China's property sector remains a drag.
 
@@ -958,7 +958,7 @@ We prefer India, Mexico and selected Southeast Asian markets, and stay underweig
 Meridian Partners
 
 Meridian Global Outlook is published by Meridian Partners. Past performance is not a guide to future returns. Unsubscribe: example.com/meridian/unsubscribe",Meridian Global Outlook <global.outlook@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:047,written,Global Outlook: Europe's quiet recovery,"Dear reader,
+written-rm-047,written,Global Outlook: Europe's quiet recovery,"Dear reader,
 
 European growth is weak but improving, and inflation has fallen faster than in the US. Valuations remain well below US levels, especially in banks and industrials.
 
@@ -967,7 +967,7 @@ This issue covers the ECB's path, currency considerations and our favourite Euro
 Meridian Partners
 
 Meridian Global Outlook is published by Meridian Partners. Past performance is not a guide to future returns. Unsubscribe: example.com/meridian/unsubscribe",Meridian Global Outlook <global.outlook@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:048,written,Global Outlook: Japan's corporate reform story,"Dear reader,
+written-rm-048,written,Global Outlook: Japan's corporate reform story,"Dear reader,
 
 Japanese companies are returning more cash to shareholders through buybacks and dividends, encouraged by exchange reforms. Combined with an end to negative rates, Japan remains one of our preferred markets.
 
@@ -976,7 +976,7 @@ We also look at whether investors should hedge yen exposure.
 Meridian Partners
 
 Meridian Global Outlook is published by Meridian Partners. Past performance is not a guide to future returns. Unsubscribe: example.com/meridian/unsubscribe",Meridian Global Outlook <global.outlook@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:049,written,Global Outlook: Commodities and the global cycle,"Dear reader,
+written-rm-049,written,Global Outlook: Commodities and the global cycle,"Dear reader,
 
 Oil prices have been range-bound as supply discipline offsets slower demand. Copper and other industrial metals are supported by electrification and grid spending.
 
@@ -985,7 +985,7 @@ We explain how commodity exposure can fit in a diversified portfolio and the ris
 Meridian Partners
 
 Meridian Global Outlook is published by Meridian Partners. Past performance is not a guide to future returns. Unsubscribe: example.com/meridian/unsubscribe",Meridian Global Outlook <global.outlook@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:050,written,Global Outlook: 2027 regional rankings,"Dear reader,
+written-rm-050,written,Global Outlook: 2027 regional rankings,"Dear reader,
 
 Our 2027 regional rankings: overweight Japan and selected emerging markets, neutral Europe and the US, underweight the UK and China. Currency trends and earnings revisions drive the changes.
 
@@ -994,7 +994,7 @@ The full outlook with charts is on our client portal.
 Meridian Partners
 
 Meridian Global Outlook is published by Meridian Partners. Past performance is not a guide to future returns. Unsubscribe: example.com/meridian/unsubscribe",Meridian Global Outlook <global.outlook@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:051,written,Muni Market Notes: Heavy supply this week,"Good afternoon,
+written-rm-051,written,Muni Market Notes: Heavy supply this week,"Good afternoon,
 
 New issuance topped $12 billion this week, the busiest week in months. Demand held up well, with most deals oversubscribed, especially in the 10-15 year range.
 
@@ -1003,7 +1003,7 @@ Credit watch: hospital and higher-education issuers continue to face pressure, w
 Bayfront Municipal Advisors
 
 Muni Market Notes - a weekly letter from Bayfront Municipal Advisors. Unsubscribe: example.com/muninotes/unsubscribe",Muni Market Notes <muni.notes@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:052,written,Muni Market Notes: Reinvestment season,"Good afternoon,
+written-rm-052,written,Muni Market Notes: Reinvestment season,"Good afternoon,
 
 Large coupon and maturity payments arrive over the summer, creating reinvestment demand that typically supports prices. We expect yields to stay range-bound until supply catches up.
 
@@ -1012,21 +1012,21 @@ Also: a closer look at transportation bonds after a strong year for toll road re
 Bayfront Municipal Advisors
 
 Muni Market Notes - a weekly letter from Bayfront Municipal Advisors. Unsubscribe: example.com/muninotes/unsubscribe",Muni Market Notes <muni.notes@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:053,written,Muni Market Notes: State budget update,"Good afternoon,
+written-rm-053,written,Muni Market Notes: State budget update,"Good afternoon,
 
 Most states closed their fiscal years with healthy reserves, although revenue growth is slowing. We highlight three states where pension funding and spending pressures deserve closer monitoring.
 
 Bayfront Municipal Advisors
 
 Muni Market Notes - a weekly letter from Bayfront Municipal Advisors. Unsubscribe: example.com/muninotes/unsubscribe",Muni Market Notes <muni.notes@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:054,written,Muni Market Notes: Ratings changes this quarter,"Good afternoon,
+written-rm-054,written,Muni Market Notes: Ratings changes this quarter,"Good afternoon,
 
 Upgrades continued to outnumber downgrades this quarter, led by local governments and utilities. Downgrades were concentrated in small private colleges and some senior living facilities.
 
 Bayfront Municipal Advisors
 
 Muni Market Notes - a weekly letter from Bayfront Municipal Advisors. Unsubscribe: example.com/muninotes/unsubscribe",Muni Market Notes <muni.notes@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:055,written,Muni Market Notes: Year-end technicals,"Good afternoon,
+written-rm-055,written,Muni Market Notes: Year-end technicals,"Good afternoon,
 
 December usually brings lighter issuance and steady demand. Tax-loss harvesting may weigh on some long-duration funds in the short term.
 
@@ -1035,7 +1035,7 @@ Our positioning: favour high-grade essential service revenue bonds and keep a la
 Bayfront Municipal Advisors
 
 Muni Market Notes - a weekly letter from Bayfront Municipal Advisors. Unsubscribe: example.com/muninotes/unsubscribe",Muni Market Notes <muni.notes@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:056,written,Estate & Legacy Letter: Is your clients' estate plan current?,"Dear reader,
+written-rm-056,written,Estate & Legacy Letter: Is your clients' estate plan current?,"Dear reader,
 
 Many estate plans were last updated before major life events or law changes. We recommend a review after marriage, divorce, a death in the family, a move to another state or the sale of a business.
 
@@ -1044,7 +1044,7 @@ This issue includes a review checklist and questions to ask clients at their ann
 Estate & Legacy Letter
 
 The Estate & Legacy Letter is general information and not legal advice. Unsubscribe: example.com/legacy/unsubscribe",Estate & Legacy Letter <legacy.letter@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:057,written,Estate & Legacy Letter: Beneficiary designations,"Dear reader,
+written-rm-057,written,Estate & Legacy Letter: Beneficiary designations,"Dear reader,
 
 Beneficiary designations on retirement accounts and life insurance override instructions in a will. Out-of-date forms are one of the most common estate planning mistakes.
 
@@ -1053,28 +1053,28 @@ We cover contingent beneficiaries, naming trusts and what happens when a benefic
 Estate & Legacy Letter
 
 The Estate & Legacy Letter is general information and not legal advice. Unsubscribe: example.com/legacy/unsubscribe",Estate & Legacy Letter <legacy.letter@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:058,written,Estate & Legacy Letter: Trusts for blended families,"Dear reader,
+written-rm-058,written,Estate & Legacy Letter: Trusts for blended families,"Dear reader,
 
 Blended families face particular challenges in passing on wealth fairly. We look at how different trust structures can provide for a surviving spouse while protecting children from an earlier marriage.
 
 Estate & Legacy Letter
 
 The Estate & Legacy Letter is general information and not legal advice. Unsubscribe: example.com/legacy/unsubscribe",Estate & Legacy Letter <legacy.letter@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:059,written,Estate & Legacy Letter: Digital assets and passwords,"Dear reader,
+written-rm-059,written,Estate & Legacy Letter: Digital assets and passwords,"Dear reader,
 
 From online accounts to cryptocurrency, digital assets are often overlooked in estate plans. We explain how to document access, appoint a digital executor and comply with platform rules.
 
 Estate & Legacy Letter
 
 The Estate & Legacy Letter is general information and not legal advice. Unsubscribe: example.com/legacy/unsubscribe",Estate & Legacy Letter <legacy.letter@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:060,written,Estate & Legacy Letter: The exemption question,"Dear reader,
+written-rm-060,written,Estate & Legacy Letter: The exemption question,"Dear reader,
 
 The federal estate tax exemption is scheduled to change, and clients with larger estates are asking what to do. We outline the main strategies being discussed - lifetime gifts, spousal lifetime access trusts and charitable vehicles - and their trade-offs.
 
 Estate & Legacy Letter
 
 The Estate & Legacy Letter is general information and not legal advice. Unsubscribe: example.com/legacy/unsubscribe",Estate & Legacy Letter <legacy.letter@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:061,written,RIA Practice Notes: Building a client service calendar,"Hi,
+written-rm-061,written,RIA Practice Notes: Building a client service calendar,"Hi,
 
 A client service calendar helps firms deliver a consistent experience. We suggest mapping out annual reviews, tax-season check-ins, birthday notes and educational events.
 
@@ -1083,35 +1083,35 @@ This issue includes a template calendar and tips for scaling it as your client c
 RIA Practice Notes
 
 RIA Practice Notes is sent to advisors who signed up at example.com/practicenotes. Unsubscribe any time.",RIA Practice Notes <practice.notes@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:062,written,RIA Practice Notes: Pricing your services,"Hi,
+written-rm-062,written,RIA Practice Notes: Pricing your services,"Hi,
 
 Should you charge by assets, a flat fee or a retainer? We compare the models, look at how clients perceive value and share what firms of different sizes are doing.
 
 RIA Practice Notes
 
 RIA Practice Notes is sent to advisors who signed up at example.com/practicenotes. Unsubscribe any time.",RIA Practice Notes <practice.notes@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:063,written,RIA Practice Notes: Hiring your first associate advisor,"Hi,
+written-rm-063,written,RIA Practice Notes: Hiring your first associate advisor,"Hi,
 
 Adding an associate advisor can free up time for growth, but the role needs a clear career path. We cover job descriptions, compensation ranges and onboarding plans for the first 90 days.
 
 RIA Practice Notes
 
 RIA Practice Notes is sent to advisors who signed up at example.com/practicenotes. Unsubscribe any time.",RIA Practice Notes <practice.notes@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:064,written,RIA Practice Notes: Next-generation clients,"Hi,
+written-rm-064,written,RIA Practice Notes: Next-generation clients,"Hi,
 
 Most heirs change advisors after inheriting. We share practical ways to build relationships with clients' adult children, from family meetings to financial education sessions.
 
 RIA Practice Notes
 
 RIA Practice Notes is sent to advisors who signed up at example.com/practicenotes. Unsubscribe any time.",RIA Practice Notes <practice.notes@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:065,written,RIA Practice Notes: Planning your 2027 goals,"Hi,
+written-rm-065,written,RIA Practice Notes: Planning your 2027 goals,"Hi,
 
 Year-end is a good time to set firm goals. We suggest focusing on a few measurable targets: client retention, referrals, operational capacity and team development.
 
 RIA Practice Notes
 
 RIA Practice Notes is sent to advisors who signed up at example.com/practicenotes. Unsubscribe any time.",RIA Practice Notes <practice.notes@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:066,written,Earnings Season Digest: Banks kick things off,"Hello,
+written-rm-066,written,Earnings Season Digest: Banks kick things off,"Hello,
 
 Large banks opened earnings season with solid results. Net interest income came in slightly ahead of forecasts, and credit card losses rose but stayed within guidance. Investment banking fees rebounded.
 
@@ -1120,7 +1120,7 @@ Next week: technology and healthcare report.
 Clearwater Equity Research
 
 Earnings Season Digest is published by Clearwater Equity Research. Unsubscribe: example.com/clearwater/unsubscribe",Earnings Season Digest <earnings.digest@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:067,written,Earnings Season Digest: Tech results mixed,"Hello,
+written-rm-067,written,Earnings Season Digest: Tech results mixed,"Hello,
 
 Large technology companies reported strong cloud revenue growth, but heavy spending on AI infrastructure weighed on margins and some share prices.
 
@@ -1129,7 +1129,7 @@ Our scorecard so far: about three quarters of companies have beaten earnings est
 Clearwater Equity Research
 
 Earnings Season Digest is published by Clearwater Equity Research. Unsubscribe: example.com/clearwater/unsubscribe",Earnings Season Digest <earnings.digest@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:068,written,Earnings Season Digest: Consumer companies sound cautious,"Hello,
+written-rm-068,written,Earnings Season Digest: Consumer companies sound cautious,"Hello,
 
 Retailers and consumer brands pointed to more cautious spending among lower-income households, while higher-income shoppers continue to spend on travel and experiences.
 
@@ -1138,14 +1138,14 @@ We look at what this means for consumer discretionary stocks into the holiday qu
 Clearwater Equity Research
 
 Earnings Season Digest is published by Clearwater Equity Research. Unsubscribe: example.com/clearwater/unsubscribe",Earnings Season Digest <earnings.digest@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:069,written,Earnings Season Digest: Industrials and the capex cycle,"Hello,
+written-rm-069,written,Earnings Season Digest: Industrials and the capex cycle,"Hello,
 
 Industrial companies reported strong order books tied to power grid upgrades, data centres and reshoring. Management teams were upbeat on next year's outlook.
 
 Clearwater Equity Research
 
 Earnings Season Digest is published by Clearwater Equity Research. Unsubscribe: example.com/clearwater/unsubscribe",Earnings Season Digest <earnings.digest@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:070,written,Earnings Season Digest: Season wrap-up,"Hello,
+written-rm-070,written,Earnings Season Digest: Season wrap-up,"Hello,
 
 With most companies reported, earnings grew in the high single digits year over year. Guidance for next quarter was slightly more cautious than usual.
 
@@ -1154,7 +1154,7 @@ Our sector winners: financials, industrials and communication services.
 Clearwater Equity Research
 
 Earnings Season Digest is published by Clearwater Equity Research. Unsubscribe: example.com/clearwater/unsubscribe",Earnings Season Digest <earnings.digest@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:071,written,The Week Ahead: Inflation data in focus,"Your calendar for the week:
+written-rm-071,written,The Week Ahead: Inflation data in focus,"Your calendar for the week:
 
 Monday - Manufacturing survey
 Tuesday - Consumer confidence
@@ -1167,7 +1167,7 @@ The CPI report is the main event. A soft reading would support hopes of rate cut
 Summit Economics
 
 The Week Ahead is a free calendar newsletter from Summit Economics. Unsubscribe: example.com/weekahead/unsubscribe",The Week Ahead <week.ahead@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:072,written,The Week Ahead: Jobs report Friday,"Your calendar for the week:
+written-rm-072,written,The Week Ahead: Jobs report Friday,"Your calendar for the week:
 
 Tuesday - Job openings (JOLTS)
 Wednesday - ADP private payrolls, services survey
@@ -1179,7 +1179,7 @@ We expect payroll growth to slow further. Watch average hourly earnings for sign
 Summit Economics
 
 The Week Ahead is a free calendar newsletter from Summit Economics. Unsubscribe: example.com/weekahead/unsubscribe",The Week Ahead <week.ahead@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:073,written,The Week Ahead: Central bank week,"Your calendar for the week:
+written-rm-073,written,The Week Ahead: Central bank week,"Your calendar for the week:
 
 Tuesday - Bank of Japan decision
 Wednesday - FOMC decision and press conference
@@ -1191,7 +1191,7 @@ With four major central banks meeting, expect higher volatility in currencies an
 Summit Economics
 
 The Week Ahead is a free calendar newsletter from Summit Economics. Unsubscribe: example.com/weekahead/unsubscribe",The Week Ahead <week.ahead@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:074,written,The Week Ahead: GDP and PCE,"Your calendar for the week:
+written-rm-074,written,The Week Ahead: GDP and PCE,"Your calendar for the week:
 
 Wednesday - Advance GDP estimate
 Thursday - Jobless claims
@@ -1202,7 +1202,7 @@ Core PCE is the Fed's preferred inflation measure. We expect a modest monthly in
 Summit Economics
 
 The Week Ahead is a free calendar newsletter from Summit Economics. Unsubscribe: example.com/weekahead/unsubscribe",The Week Ahead <week.ahead@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:075,written,The Week Ahead: Holiday-shortened trading,"Your calendar for the week:
+written-rm-075,written,The Week Ahead: Holiday-shortened trading,"Your calendar for the week:
 
 Markets close early on Wednesday and are shut on Thursday for the holiday. Data is light: durable goods orders and the final reading of consumer sentiment.
 
@@ -1211,7 +1211,7 @@ Low volumes can exaggerate price moves, so we caution against reading too much i
 Summit Economics
 
 The Week Ahead is a free calendar newsletter from Summit Economics. Unsubscribe: example.com/weekahead/unsubscribe",The Week Ahead <week.ahead@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:076,written,Digital Assets Policy Digest: Custody rules for advisors,"This week:
+written-rm-076,written,Digital Assets Policy Digest: Custody rules for advisors,"This week:
 
 Regulators issued new guidance on how investment advisers can hold digital assets for clients, including the use of qualified custodians and segregation of client assets.
 
@@ -1220,7 +1220,7 @@ What it means for RIAs: firms advising on spot bitcoin or ether ETFs face fewer 
 Digital Assets Policy Digest
 
 Digital Assets Policy Digest tracks regulation, not prices. Not investment advice. Unsubscribe: example.com/dapd/unsubscribe",Digital Assets Policy Digest <digital.policy@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:077,written,Digital Assets Policy Digest: Stablecoin legislation advances,"This week:
+written-rm-077,written,Digital Assets Policy Digest: Stablecoin legislation advances,"This week:
 
 A stablecoin bill passed a key committee vote, setting reserve, audit and disclosure requirements for issuers. Industry groups broadly welcomed the clarity.
 
@@ -1229,28 +1229,28 @@ We summarise the main provisions and the open questions on state versus federal 
 Digital Assets Policy Digest
 
 Digital Assets Policy Digest tracks regulation, not prices. Not investment advice. Unsubscribe: example.com/dapd/unsubscribe",Digital Assets Policy Digest <digital.policy@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:078,written,Digital Assets Policy Digest: Tax reporting changes,"This week:
+written-rm-078,written,Digital Assets Policy Digest: Tax reporting changes,"This week:
 
 New broker reporting rules for digital assets take effect next year. Clients who trade crypto on exchanges will receive new tax forms showing proceeds and, later, cost basis.
 
 Digital Assets Policy Digest
 
 Digital Assets Policy Digest tracks regulation, not prices. Not investment advice. Unsubscribe: example.com/dapd/unsubscribe",Digital Assets Policy Digest <digital.policy@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:079,written,Digital Assets Policy Digest: Enforcement roundup,"This week:
+written-rm-079,written,Digital Assets Policy Digest: Enforcement roundup,"This week:
 
 A roundup of recent enforcement actions against unregistered crypto lending platforms and fraudulent token offerings. A reminder that many 'guaranteed yield' products remain unregistered securities.
 
 Digital Assets Policy Digest
 
 Digital Assets Policy Digest tracks regulation, not prices. Not investment advice. Unsubscribe: example.com/dapd/unsubscribe",Digital Assets Policy Digest <digital.policy@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:080,written,Digital Assets Policy Digest: Year in review,"This week:
+written-rm-080,written,Digital Assets Policy Digest: Year in review,"This week:
 
 Our review of the year in digital asset regulation: spot ETF approvals, progress on stablecoin rules, new tax reporting and continued enforcement. We also preview what to expect in 2027.
 
 Digital Assets Policy Digest
 
 Digital Assets Policy Digest tracks regulation, not prices. Not investment advice. Unsubscribe: example.com/dapd/unsubscribe",Digital Assets Policy Digest <digital.policy@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:081,written,Sustainable Investing Monthly: ESG fund flows cool,"Dear reader,
+written-rm-081,written,Sustainable Investing Monthly: ESG fund flows cool,"Dear reader,
 
 Flows into ESG funds slowed again this year, with outflows concentrated in broad ESG equity funds. Climate solutions and green bond funds held up better.
 
@@ -1259,35 +1259,35 @@ We look at why demand is shifting from labels to specific outcomes.
 Greenleaf Analytics
 
 Sustainable Investing Monthly is published by Greenleaf Analytics. Unsubscribe: example.com/greenleaf/unsubscribe",Sustainable Investing Monthly <sustainable.monthly@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:082,written,Sustainable Investing Monthly: Green bonds explained,"Dear reader,
+written-rm-082,written,Sustainable Investing Monthly: Green bonds explained,"Dear reader,
 
 Green bonds finance projects such as renewable energy and energy-efficient buildings. We explain how they are verified, whether they offer a yield difference and how to judge 'greenwashing' risk.
 
 Greenleaf Analytics
 
 Sustainable Investing Monthly is published by Greenleaf Analytics. Unsubscribe: example.com/greenleaf/unsubscribe",Sustainable Investing Monthly <sustainable.monthly@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:083,written,Sustainable Investing Monthly: Clients' values and portfolios,"Dear reader,
+written-rm-083,written,Sustainable Investing Monthly: Clients' values and portfolios,"Dear reader,
 
 Clients increasingly ask about aligning portfolios with their values. We offer a framework for these conversations: exclusions, tilts and impact investments, and how each affects diversification.
 
 Greenleaf Analytics
 
 Sustainable Investing Monthly is published by Greenleaf Analytics. Unsubscribe: example.com/greenleaf/unsubscribe",Sustainable Investing Monthly <sustainable.monthly@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:084,written,Sustainable Investing Monthly: Disclosure rules update,"Dear reader,
+written-rm-084,written,Sustainable Investing Monthly: Disclosure rules update,"Dear reader,
 
 New climate disclosure rules in Europe and several US states are changing what companies report. We summarise the key requirements and what investors can expect to see in annual reports.
 
 Greenleaf Analytics
 
 Sustainable Investing Monthly is published by Greenleaf Analytics. Unsubscribe: example.com/greenleaf/unsubscribe",Sustainable Investing Monthly <sustainable.monthly@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:085,written,Sustainable Investing Monthly: 2027 themes,"Dear reader,
+written-rm-085,written,Sustainable Investing Monthly: 2027 themes,"Dear reader,
 
 Our 2027 themes: grid modernisation, water infrastructure, energy storage and sustainable agriculture. We also discuss valuations after a tough two years for clean energy stocks.
 
 Greenleaf Analytics
 
 Sustainable Investing Monthly is published by Greenleaf Analytics. Unsubscribe: example.com/greenleaf/unsubscribe",Sustainable Investing Monthly <sustainable.monthly@example.com>,Sam Okafor <sam.okafor@example.com>,newsletter,
-written:086,written,Advisor Tech Roundup: CRM integrations,"This week in advisor technology:
+written-rm-086,written,Advisor Tech Roundup: CRM integrations,"This week in advisor technology:
 
 - Several CRM platforms announced deeper integrations with custodians and e-signature tools.
 - Financial planning software adds scenario tools for Social Security and Medicare.
@@ -1296,28 +1296,28 @@ written:086,written,Advisor Tech Roundup: CRM integrations,"This week in advisor
 Advisor Tech Roundup
 
 Advisor Tech Roundup - independent coverage of wealth management technology. Unsubscribe: example.com/atr/unsubscribe",Advisor Tech Roundup <tech.roundup@example.com>,Jordan Ellis <jordan.ellis@example.com>,newsletter,
-written:087,written,Advisor Tech Roundup: AI meeting assistants,"This week in advisor technology:
+written-rm-087,written,Advisor Tech Roundup: AI meeting assistants,"This week in advisor technology:
 
 AI meeting assistants that draft notes and follow-up tasks are spreading quickly. We review what to check before adopting one: data storage, recordkeeping obligations and client consent.
 
 Advisor Tech Roundup
 
 Advisor Tech Roundup - independent coverage of wealth management technology. Unsubscribe: example.com/atr/unsubscribe",Advisor Tech Roundup <tech.roundup@example.com>,Priya Nair <priya.nair@example.com>,newsletter,
-written:088,written,Advisor Tech Roundup: Cybersecurity basics,"This week in advisor technology:
+written-rm-088,written,Advisor Tech Roundup: Cybersecurity basics,"This week in advisor technology:
 
 Phishing emails pretending to be custodians and e-signature services remain the top threat to advisory firms. We list simple controls that stop most attacks: multi-factor authentication, call-back verification for money movement and staff training.
 
 Advisor Tech Roundup
 
 Advisor Tech Roundup - independent coverage of wealth management technology. Unsubscribe: example.com/atr/unsubscribe",Advisor Tech Roundup <tech.roundup@example.com>,Marcus Webb <marcus.webb@example.com>,newsletter,
-written:089,written,Advisor Tech Roundup: Rebalancing software compared,"This week in advisor technology:
+written-rm-089,written,Advisor Tech Roundup: Rebalancing software compared,"This week in advisor technology:
 
 We compare five rebalancing and trading platforms on tax-aware features, model management and integration with major custodians. Pricing ranges widely depending on account count.
 
 Advisor Tech Roundup
 
 Advisor Tech Roundup - independent coverage of wealth management technology. Unsubscribe: example.com/atr/unsubscribe",Advisor Tech Roundup <tech.roundup@example.com>,Elena Torres <elena.torres@example.com>,newsletter,
-written:090,written,Advisor Tech Roundup: Our 2026 tech awards,"This week in advisor technology:
+written-rm-090,written,Advisor Tech Roundup: Our 2026 tech awards,"This week in advisor technology:
 
 Our annual awards recognise the best tools for planning, portfolio management, client communication and compliance, based on a survey of more than 800 advisors.
 
