@@ -1,22 +1,40 @@
-# Written Wealth-Management Notices for a Junk-Mail Filter
+# Recent Newsletters and Promotions for a Junk-Mail Filter
 
-A set of 300 written emails of the kind a wealth-management advisor receives from custodians, banks, e-signature tools, CRMs and calendars, labelled for training and testing a junk-mail filter.
+574 labelled marketing and newsletter emails, read as if they arrived in a wealth-management advisor's inbox, for training and testing a junk-mail filter.
 
-Target mix:
-| Category | Target |
+## Sources
+| Source | Licence | Rows |
+|---|---|---|
+| [jason23322/high-accuracy-email-classifier](https://huggingface.co/datasets/jason23322/high-accuracy-email-classifier) | Apache-2.0 | 270 |
+| [imnim/multiclass-email-classification](https://huggingface.co/datasets/imnim/multiclass-email-classification) | MIT | 214 |
+| Written finance newsletters (`source` = `written`) | — | 90 |
+
+Both public datasets are synthetic. The written newsletters use made-up firms and people, with example.com addresses only.
+
+## Category counts
+| Category | Count |
 |---|---|
-| institution_notice | about 120 |
-| workflow_notification | about 100 |
-| calendar_message | about 80 |
-
-- Keys look like `written-rm-001`, and `source` is `written`.
-- All people are made up and use example.com addresses. Links point to example.com, and none are working login links. Real company names (custodians, e-signature and CRM tools) are used.
+| promotion | 243 |
+| newsletter | 154 |
+| social_notification | 51 |
+| other_junk | 43 |
+| colleague_conversation | 34 |
+| phishing_scam | 30 |
+| institution_notice | 12 |
+| survey_request | 5 |
+| personal_conversation | 1 |
+| calendar_message | 1 |
+| **Total** | **574** (109 with an unsure note) |
 
 ## Files
 | File | What it is |
 |---|---|
-| `emails.csv` | Final labelled emails (to come) |
-| `DATASHEET.md` | Tool, every prompt word for word, what was edited by hand, and how labels were checked (to come) |
+| `emails.csv` | Final labelled emails (UTF-8; columns key, source, subject, body, from_address, to_addresses, category, unsure_note) |
+| `DATASHEET.md` | Sources, cleaning, how labels were made and checked, hard cases, known problems |
+| `written_newsletters.py` | Script that produces the 90 written newsletters |
+| `check_emails.py` | Checks `emails.csv` and that the datasheet counts match: `python check_emails.py emails.csv DATASHEET.md` |
+
+The Kaggle notebook that pulls, cleans and samples the public datasets is linked in `DATASHEET.md`.
 
 ## Author
 Rehan Mhate · Kaggle: rehanmhate
