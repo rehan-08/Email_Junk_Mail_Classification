@@ -49,7 +49,7 @@ Intern: Rehan Mhate · Dates: 2026-12-06 to 2026-12-13 · Guide version: 2026-11
 - Anything else left out, and why: nothing was dropped after sampling. All 484 sampled emails were labelled.
 
 ## Labelling
-- Who labelled, and roughly how many hours: Rehan Mhate, about <n> hours (labelling and review). Labelling was done in a Google Sheet; its version history shows when labels were edited: https://docs.google.com/spreadsheets/d/1n7Ie9rNDQekeMpfuwwGKWtKCgUQ2_czygrlM7SR0Zdc/edit?gid=534170847#gid=534170847
+- Who labelled, and roughly how many hours: Rehan Mhate, about 4 hours (labelling and review: about 1 hour on 2026-12-12 and 3 hours on 2026-12-15, from the sheet's version history). Labelling was done in a Google Sheet; its version history shows when labels were edited: https://docs.google.com/spreadsheets/d/1n7Ie9rNDQekeMpfuwwGKWtKCgUQ2_czygrlM7SR0Zdc/edit?gid=534170847#gid=534170847
 - Was a tool or LLM used to suggest labels? Yes. Claude (claude-opus-5-5) in Claude Code read every sampled email and suggested a category and, where unsure, a note. Prompts, word for word: "give me a list of whats what and I will take a look over what you labelled", then "or can you just label and i will crosscheck". Before that I had labelled 33 emails myself; 14 of those differed from Claude's suggestion, and I kept my own label. I then checked every suggested label. Labels that differ from Claude's suggestion: 14, all from the 33 I had labelled myself before Claude's suggestions (I kept my own label each time). The labels in the sheet match emails.csv. Written newsletters were labelled `newsletter` when written.
 - Most common reasons for "unsure":
   - Company product or service announcements: newsletter or promotion?
