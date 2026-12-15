@@ -1,6 +1,6 @@
 # Datasheet: [Email dataset] Recent newsletters and promotions
 
-Intern: Rehan Mhate · Dates: 2026-12-06 to 2026-12-13 · Guide version: 2026-11-10
+Intern: Rehan Mhate · Dates: 2026-12-06 to 2026-12-15 · Guide version: 2026-11-10
 
 ## Summary
 - Emails submitted: 574
